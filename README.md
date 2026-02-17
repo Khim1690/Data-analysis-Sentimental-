@@ -1,9 +1,9 @@
 # Data-analysis-Sentimental-
-<img width="259" height="217" alt="Screenshot 2026-02-15 231235" src="https://github.com/user-attachments/assets/bb78ee82-984a-47bd-8529-62643ffbd376" />
 
 
 
-### What This Project Is About
+
+### About
 
 This project analyzes a dataset called uscomments.csv. It contains YouTube comment data.
 
@@ -31,7 +31,7 @@ There were warnings about data types
 
 This project helped me understand that real-world data is not always clean.
 
-### What I Did
+### Process
 
 Imported the dataset
 
@@ -43,7 +43,7 @@ Cleaned what I could
 
 Explored patterns
 
-### Screenshots
+### Screenshot results
 
 
 
@@ -61,6 +61,4 @@ height="1339" alt="Screenshot 2026-02-13 172102" src="https://github.com/user-at
 📷 <img width="1331" height="1126" alt="Screenshot 2026-02-13 144852" src="https://github.com/user-attachments/assets/92f5b767-8fa8-47d7-aebf-e84ee558c73c" />
 
 
-### What I Learned
 
-This project improved my data cleaning skills. It also taught me to not panic when I see warnings or errors. Instead, I learned to read them and fix the issue step by step.
